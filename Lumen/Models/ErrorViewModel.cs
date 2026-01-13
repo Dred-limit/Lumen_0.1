@@ -1,4 +1,4 @@
-namespace Lumen_0._1.Models
+namespace Lumen.Models
 {
     public class ErrorViewModel
     {

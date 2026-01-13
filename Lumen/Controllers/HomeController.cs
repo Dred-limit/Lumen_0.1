@@ -1,8 +1,8 @@
 using System.Diagnostics;
-using Lumen_0._1.Models;
+using Lumen.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Lumen_0._1.Controllers
+namespace Lumen.Controllers
 {
     public class HomeController : Controller
     {

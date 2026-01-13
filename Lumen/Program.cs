@@ -1,4 +1,9 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using Lumen.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<LumenContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("LumenContext") ?? throw new InvalidOperationException("Connection string 'LumenContext' not found.")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
